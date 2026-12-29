@@ -1,0 +1,11 @@
+{
+  "name": "design-agency-static",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/static.mjs serve",
+    "build": "node scripts/static.mjs",
+    "preview": "node scripts/static.mjs serve dist"
+  }
+}
